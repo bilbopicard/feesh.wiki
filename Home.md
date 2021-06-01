@@ -1,1 +1,1 @@
-Welcome to the feesh wiki!
+Feesh is a Wag clone but for feeding fish.
