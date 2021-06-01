@@ -1,6 +1,6 @@
 # Database Schema
 
-![](https://github.com/bilbopicard/feesh/blob/master/assets/schema2.png)
+![](https://github.com/bilbopicard/feesh/blob/master/assets/schema.png)
 
 # Backend Routes
 
